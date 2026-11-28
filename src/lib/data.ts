@@ -1,9 +1,10 @@
 // =====================================================================
 //  DONNÉES CENTRALES DU SITE — L'ORDRE DES DUCS
 // ---------------------------------------------------------------------
-//  ⭐ Modifie ce fichier pour personnaliser l'intégralité du contenu :
-//  textes, événements, bureau, FAQ, partenaires, galerie… sans toucher
-//  aux composants React.
+//  ⭐ Modifie ce fichier pour personnaliser l'intégralité du contenu.
+//  NOTE : l'association a 1 an (fondée en 2025) → aucun chiffre
+//  inventé (membres, tournois, événements). Ajoute les vrais
+//  chiffres dans STATS quand tu les connais.
 // =====================================================================
 
 export const ASSO = {
@@ -11,7 +12,7 @@ export const ASSO = {
   initials: "ODD",
   tagline: "La tradition bourguignonne, l'esprit étudiant",
   city: "Dijon",
-  founded: 2018,
+  founded: 2025,
   email: "contact@ordredesducs.fr",
   address: "18 rue des Ducs, 21000 Dijon",
   instagramUrl: "https://www.instagram.com/ordre.des.ducs/",
@@ -125,7 +126,7 @@ export type AssoEvent = {
   image: string;
 };
 
-/** ⚠️ Dates de démonstration (2025-2027) : adapte-les à ton agenda réel */
+/** ⚠️ Dates de démonstration : adapte-les à ton agenda réel */
 export const EVENTS: AssoEvent[] = [
   {
     id: "integration-2026",
@@ -149,7 +150,7 @@ export const EVENTS: AssoEvent[] = [
   },
   {
     id: "tournoi-2026",
-    title: "Tournoi de Bras de Fer des Ducs — Édition VII",
+    title: "Tournoi de Bras de Fer des Ducs",
     description:
       "Le rendez-vous de l'automne dijonnais : catégories dames et messieurs, arbitres diplomés de l'Ordre, buvette et tombola solidaire.",
     date: "2026-11-19T18:30:00",
@@ -189,9 +190,9 @@ export const EVENTS: AssoEvent[] = [
   },
   {
     id: "bal-des-ducs-2025",
-    title: "Bal des Ducs — Édition V",
+    title: "Bal des Ducs",
     description:
-      "Plus de 400 étudiants, DJ jusqu'au bout de la nuit, photomaton doré et la traditionnelle valse d'ouverture. Une légende du campus.",
+      "DJ jusqu'au bout de la nuit, photomaton doré et la traditionnelle valse d'ouverture : une soirée qui restera dans les annales du campus.",
     date: "2025-05-10T20:00:00",
     location: "Parc de la Colombière, Dijon",
     category: "Soirée",
@@ -199,9 +200,9 @@ export const EVENTS: AssoEvent[] = [
   },
   {
     id: "tournoi-2025",
-    title: "Tournoi de Bras de Fer des Ducs — Édition VI",
+    title: "Tournoi de Bras de Fer des Ducs",
     description:
-      "64 participants, 3 heures de duels acharnés et une finale restée dans les annales. Malik de Semur conserve son titre.",
+      "La première édition du Tournoi des Ducs : duels, fair-play et ambiance garantie. Le début d'une grande tradition.",
     date: "2025-11-20T18:30:00",
     location: "Forge & Musculation Dijon",
     category: "Tournoi",
@@ -209,12 +210,16 @@ export const EVENTS: AssoEvent[] = [
   },
 ];
 
-/** Chiffres clés (compteurs animés sur l'accueil) */
+/**
+ * Bandeau « esprit de l'Ordre » (remplace les chiffres clés).
+ * 👉 Quand tu connaîtras tes vrais chiffres (membres, tournois…),
+ * ajoute-les ici sous la forme { icon, title, text }.
+ */
 export const STATS = [
-  { label: "Membres actifs", value: 150, suffix: "+" },
-  { label: "Événements par an", value: 20, suffix: "+" },
-  { label: "Éditions du Tournoi des Ducs", value: 6, suffix: "" },
-  { label: "Années d'histoire", value: 8, suffix: "" },
+  { icon: "🎉", title: "1 an", text: "L'aventure de l'Ordre vient de commencer" },
+  { icon: "⚔️", title: "Fair-play", text: "Toujours, sur toutes les tables" },
+  { icon: "🍷", title: "Bourgogne", text: "Notre terroir, notre fierté" },
+  { icon: "🤝", title: "Zéro solitude", text: "Personne ne dîne seul au Duché" },
 ];
 
 /** Aperçus de posts Instagram (factices) pour la section réseaux sociaux */
@@ -245,7 +250,7 @@ export const INSTA_POSTS = [
     image: "https://picsum.photos/seed/odd-insta-4/600/600",
     likes: 604,
     comments: 88,
-    caption: "Bal des Ducs : 400 étudiants, une seule nuit 🎉",
+    caption: "Bal des Ducs : une nuit inoubliable 🎉",
   },
   {
     id: 5,
@@ -273,37 +278,22 @@ export const PARTNERS = [
   { name: "Imprimerie Guillaume", type: "Services" },
 ];
 
-/** Timeline de l'association (page À propos) */
+/** Timeline de l'association (page À propos) — 1 an d'existence */
 export const ASSO_TIMELINE = [
   {
-    year: "2018",
-    title: "La fondation de l'Ordre",
-    text: "Six amis de campus, un comptoir de bistrot et une idée fixe : recréer l'esprit des grandes cours des Ducs de Bourgogne. L'Ordre des Ducs est né.",
-  },
-  {
-    year: "2019",
-    title: "Le premier tournoi de bras de fer",
-    text: "Sur une table de la cité universitaire, l'édition I du Tournoi des Ducs rassemble 40 étudiants. La légende est lancée.",
-  },
-  {
-    year: "2021",
-    title: "Le retour du Duché",
-    text: "Après la pause sanitaire, l'Ordre revient plus fort : nouvelles associations partenaires, soirées à guichets fermés et esprit renouvelé.",
-  },
-  {
-    year: "2023",
-    title: "Le Gala des Ducs",
-    text: "Premier gala costumé à thème médiéval : 300 invités, orchestre live et la traditionnelle « Table des Braves » dressée pour l'occasion.",
-  },
-  {
     year: "2025",
-    title: "L'Ordre s'ouvre à la ville",
-    text: "Partenariats avec les commerces dijonnais, tournois ouverts à tous les campus et lancement du site officiel de l'Ordre.",
+    title: "La fondation de l'Ordre",
+    text: "Un groupe d'amis de campus, un comptoir de bistrot et une idée fixe : recréer l'esprit des grandes cours des Ducs de Bourgogne. L'Ordre des Ducs est né.",
+  },
+  {
+    year: "2025 – 2026",
+    title: "Les premières heures",
+    text: "Premières soirées, premières intégrations et les débuts du Tournoi de Bras de Fer des Ducs : le bouche-à-oreille fait le reste.",
   },
   {
     year: "Aujourd'hui",
     title: "À toi d'écrire la suite",
-    text: "150+ membres actifs, 20+ événements par an et toujours la même devise : la table est dressée — rejoins-nous !",
+    text: "L'Ordre grandit chaque semaine. La table est dressée : rejoins-nous pour écrire le prochain chapitre !",
   },
 ];
 
@@ -437,7 +427,7 @@ export const GALLERY: GalleryItem[] = [
 /** Vidéos de la galerie (liens à remplacer par tes vraies vidéos) */
 export const GALLERY_VIDEOS = [
   {
-    title: "L'édition VI du Tournoi des Ducs en 60 secondes",
+    title: "Le Tournoi des Ducs en 60 secondes",
     duration: "1:02",
     thumb: "https://picsum.photos/seed/odd-vid-1/800/450",
     link: "https://www.instagram.com/ordre.des.ducs/",

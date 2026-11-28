@@ -74,14 +74,12 @@ export function AboutPreview() {
             sizes="(max-width: 1024px) 100vw, 50vw"
             className="relative rounded-3xl object-cover shadow-card-glow"
           />
-          {/* Badge flottant */}
+          {/* Badge flottant — sans chiffre inventé */}
           <div className="card absolute -bottom-6 left-6 !flex items-center gap-3 !p-4">
             <Crown className="h-6 w-6 text-gold-500" aria-hidden />
             <div>
-              <p className="font-bold">150+ membres</p>
-              <p className="text-xs opacity-70">
-                et des recrues chaque semaine
-              </p>
+              <p className="font-bold">La Cour grandit</p>
+              <p className="text-xs opacity-70">des recrues chaque semaine</p>
             </div>
           </div>
         </motion.div>

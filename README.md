@@ -1,6 +1,6 @@
 # 🏰 L'Ordre des Ducs — Site officiel
 
-> « La table est dressée » — Association étudiante de Dijon inspirée de l'épopée des Ducs de Bourgogne.
+> « La table est dressée » — Association étudiante de Dijon inspirée de l'épopée des Ducs de Bourgogne. Fondée en 2025.
 
 Site web moderne, élégant et responsive pour faire connaître l'association : histoire du **bras de fer en France**, événements, galerie, adhésion, **QR code Instagram**, carte de Dijon, newsletter, dark mode et bien plus.
 
@@ -14,7 +14,7 @@ Site web moderne, élégant et responsive pour faire connaître l'association : 
 - 🎞 **Animations fluides** (Framer Motion) : parallaxe, apparitions au scroll, compteurs animés
 - 📅 **Calendrier interactif** des événements (navigation mois par mois, détail par jour, code couleur par catégorie)
 - ⏱ **Compte à rebours** du prochain événement
-- 📊 **Compteurs animés** : membres, événements par an, éditions du tournoi
+- 🏅 **Bandeau « esprit de l'Ordre »** sans chiffres inventés (ajoute tes vrais chiffres dans `STATS` quand tu les connais)
 - 📲 **QR code** généré côté client, pointant vers https://www.instagram.com/ordre.des.ducs/
 - 📸 Section « Suivez-nous sur Instagram » : aperçus de posts, compteur d'abonnés, bouton animé
 - 🗺 **Carte interactive de Dijon** (OpenStreetMap, sans clé API)
@@ -93,7 +93,7 @@ ordre-des-duc-/
 
 | Quoi | Où |
 |---|---|
-| Nom, slogan, Instagram, e-mail, adresse | `ASSO` |
+| Nom, slogan, Instagram, e-mail, adresse, année de fondation | `ASSO` |
 | Événements (dates, lieux, catégories) | `EVENTS` |
 | Membres du bureau | `BUREAU` |
 | Timeline de l'association | `ASSO_TIMELINE` |
@@ -104,7 +104,7 @@ ordre-des-duc-/
 | Galerie photos / vidéos | `GALLERY` / `GALLERY_VIDEOS` |
 | Tarifs d'adhésion | `ADHESION` |
 | Compte d'abonnés Instagram (simulé) | `ASSO.followers` |
-| Chiffres clés | `STATS` |
+| Bandeau « esprit » (mets tes vrais chiffres ici) | `STATS` |
 
 ### Couleurs
 
@@ -133,6 +133,6 @@ Pense à mettre à jour `SITE_URL` dans `src/app/layout.tsx`, `sitemap.ts` et `r
 
 ## 📄 Licence & crédits
 
-Contenu de démonstration : noms du bureau fictifs (inspirés des communes de Bourgogne), événements et partenaires d'exemple — à remplacer par les vraies données de l'association.
+Contenu de démonstration : noms du bureau fictifs (inspirés des communes de Bourgogne), événements et partenaires d'exemple — à remplacer par les vraies données de l'association. **Aucun chiffre inventé** (membres, tournois, événements) : le bandeau d'accueil présente l'esprit de l'asso tant que tu ne connais pas ses vraies statistiques.
 
 Fait avec ❤️ à Dijon.
