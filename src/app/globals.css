@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-parchemin text-stone-900 dark:bg-nuit-950 dark:text-parchemin;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display;
+  }
+
+  ::selection {
+    @apply bg-gold-500/40;
+  }
+
+  /* Accessibilité : anneau doré visible à la navigation clavier */
+  :focus-visible {
+    @apply rounded-sm outline-none ring-2 ring-gold-500 ring-offset-2 ring-offset-parchemin dark:ring-offset-nuit-950;
+  }
+}
+
+@layer components {
+  .container-site {
+    @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-pad {
+    @apply py-20 sm:py-28;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-gold-400 to-gold-600 px-6 py-3 font-semibold text-nuit-950 shadow-gold transition-transform duration-200 hover:scale-[1.03] active:scale-95;
+  }
+
+  .btn-outline {
+    @apply inline-flex items-center gap-2 rounded-full border-2 border-gold-500/60 px-6 py-3 font-semibold text-gold-700 transition hover:border-gold-500 hover:bg-gold-500/10 dark:text-gold-300;
+  }
+
+  .card {
+    @apply rounded-2xl border border-gold-500/20 bg-white/70 p-6 shadow-sm dark:border-gold-500/15 dark:bg-white/[0.04] dark:shadow-none;
+  }
+
+  .chip {
+    @apply inline-flex items-center gap-1 rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .text-gradient-gold {
+    @apply bg-gradient-to-r from-gold-200 via-gold-400 to-gold-600 bg-clip-text text-transparent;
+  }
+}
+
+/* Motif discret « tapisserie ducale » pour certaines sections */
+.pattern-royal {
+  background-image: radial-gradient(rgba(212, 164, 38, 0.07) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+/* Accessibilité : respecte les préférences de réduction d'animations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
